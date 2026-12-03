@@ -1,5 +1,7 @@
 # 30 Dias para se Reconectar com Deus · Página de vendas
 
+🔗 **Ver online:** [luzdecadaverso.vercel.app](https://luzdecadaverso.vercel.app)
+
 Landing page de vendas do ebook devocional **"30 Dias para se Reconectar com Deus"**, vendido pela Kiwify. A copy fala com quem se afastou da fé sem querer e conduz a leitora da identificação com a dor até a compra.
 
 ## Estrutura da página
